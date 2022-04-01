@@ -1,41 +1,58 @@
-# Welcome
+# Real-Time Systems
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+In dit repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de cursus RTS10 (Real-Time Systems) van de minor Embedded Systems van de Hogeschool Rotterdam gebruikt worden.
 
-## Wiki features
+**Let op! Deze wiki is nog niet volledig voor studiejaar 2022-2023.**
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. The [Bitbucket documentation](https://confluence.atlassian.com/x/FA4zDQ) has more information about using a wiki.
+De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/rts10/issues) aan.
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+## Cursushandleiding
 
-Go ahead and try:
+- [Cursushandleiding_RTS10.pdf](Cursushandleiding/Cursushandleiding_RTS10.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding_RTS10_ebook.pdf](Cursushandleiding/Cursushandleiding_RTS10_ebook.pdf) om online te bekijken.
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/rts10.git/wiki
-```
+## Weekplanning
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+| Week | PowerPoint                                               | Pdf                                                    | Opdrachten                                                | Opmerkingen en verwijzingen |
+| ---- | -------------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------- | --------------------------- |
+| 1    | [Week1.pptx](Presentaties/Presentatie_RTS10_week_1.pptx) | [Week1.pdf](Presentaties/Presentatie_RTS10_week_1.pdf) | [Opdrachten Week 1.pdf](Opdrachten/Opdrachten_Week_1.pdf) |                             |
+| 2    |                                                          |                                                        | ...volgt nog...                                           |                             |
+| 3    |                                                          |                                                        | ...volgt nog...                                           |                             |
+| 4    |                                                          |                                                        | ...volgt nog...                                           |                             |
+| 5    |                                                          |                                                        | ...volgt nog...                                           |                             |
+| 6    |                                                          |                                                        | ...volgt nog...                                           |                             |
+| 7    |                                                          |                                                        | ...volgt nog...                                           |                             |
+| 8    |                                                          |                                                        | ...volgt nog...                                           |                             |
 
-## Syntax highlighting
+## Benodigde hardware
 
+We maken bij RTS10 gebruik van het [STM32F411E-DISCO](https://www.st.com/resource/en/user_manual/dm00148985-discovery-kit-with-stm32f411ve-mcu-stmicroelectronics.pdf) ontwikkelbord. Dit kun je op de hogeschool aanschaffen. 
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+![](STM32F411-DISCO.webp)
 
-[Pygments]: http://pygments.org/
+Om de tijdsduur van digitale signalen nauwkeurig te meten raden wij je aan zelf een eenvoudige logic analyser aan te schaffen (er is een beperkt aantal logic analysers op school beschikbaar om uit te lenen).
+Het is van belang dat de logic analyser te gebruiken is met de software van *Saleae*. Enkele opties zijn:
 
+- [Usb Logic Scm 24Mhz 8 Kanaals 24M/Seconden Logic Analyzer Debugger Voor Arm Fpga Logic Analyzer Logic 24M 8CH|Oscilloscopes| - AliExpress](https://nl.aliexpress.com/item/32873970588.html?spm=a2g0o.productlist.0.0.107612f1knk3BA&algo_pvid=d24d929a-c3d1-4b84-98bd-a651cc17ed20&algo_exp_id=d24d929a-c3d1-4b84-98bd-a651cc17ed20-0);
+- [AZDelivery Logische Analyser 8 CH, 24MHz USB kabel compatibel met Arduino inclusief E-Book! : Amazon.nl: Elektronica](https://www.amazon.nl/AZDelivery-Logische-Analyser-compatibel-inclusief/dp/B01MUFRHQ2/ref=sr_1_1_sspa?__mk_nl_NL=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=logic%2Banalyzer&qid=1629962976&sr=8-1-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzTlA4Q0NUMDVGTE9XJmVuY3J5cHRlZElkPUEwMzE5NDU5MkM1OTg3STRKTUgyViZlbmNyeXB0ZWRBZElkPUEwMTAxODAyTUMwMTA2UFlKR1pQJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ&th=1).
 
-Here's an example of some Python code:
+## Benodigde software
 
-```python
+We maken bij RTS10 gebruik van:
 
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
+- *...volgt nog...*
+- De software voor de logic analyser kun je vinden in Liquit en op [https://www.saleae.com/downloads/](https://www.saleae.com/downloads/).
 
+## Literatuur
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+- Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf. In dit gratis boek kun je gedetailleerde informatie over C vinden.
+- Edward Ashford Lee en Sanjit Arunkumar Seshia. *Introduction to Embedded Systems - A Cyber-Physical Systems Approach.* Second Edition, [version 2.2](https://ptolemy.berkeley.edu/books/leeseshia/releases/LeeSeshia_DigitalV2_2.pdf). MITPress, 2017. ISBN: 978-0-262-*53381*-2. URL: [Lee and Seshia, Introduction to Embedded Systems](http://leeseshia.org/)
+- Ken Tindell en Hans Hansson. *Real-time Systems and Fixed Priority Scheduling.* 1995. URL: [https://www.it.uu.se/edu/course/homepage/realtid/ht06/Realtime_Compendium.pdf](Books/Realtime_Compendium.pdf)
+- ...
 
+## Extra informatie
 
-Have fun!
+- Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: [comp.lang.c Frequently Asked Questions](http://c-faq.com/).
+- Veel gedetailleerde informatie over C kun je ook vinden op: [C reference - cppreference.com](http://en.cppreference.com/w/c).
+- [POSIX API: The Open Group Base Specifications Issue 7, 2018 edition IEEE Std 1003.1™-2017 (Revision of IEEE Std 1003.1-2008)](https://pubs.opengroup.org/onlinepubs/9699919799/)
+- ...
