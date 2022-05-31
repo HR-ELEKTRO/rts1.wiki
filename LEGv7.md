@@ -46,9 +46,9 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
 
 ## Kopiëren
 
-- `MOVS <Rd>,<Rm>` [Move (register](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJFFII)
+- `MOVS <Rd>,<Rm>` [Move (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJFFII)
 
-- `MOVS <Rd>,#<imm8>` [Move (8-bit immediate](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCDEDI)
+- `MOVS <Rd>,#<imm8>` [Move (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCDEDI)
 
 ## Vergelijken met nul en spring
 
@@ -114,5 +114,3 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
 - `SUB SP,SP,#<imm7>` [Subtract (SP minus 7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABDJDIA)
 
 - `ADD SP,SP,#<imm7>` [ADD (SP plus 7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFIGFA)
-
-
