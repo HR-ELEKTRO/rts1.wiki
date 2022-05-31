@@ -13,16 +13,16 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Weekplanning
 
-| Week | PowerPoint                                               | Pdf                                                    | Opdrachten                                                | Opmerkingen en verwijzingen |
-| ---- | -------------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------- | --------------------------- |
-| 1    | [Week1.pptx](Presentaties/Presentatie_RTS10_week_1.pptx) | [Week1.pdf](Presentaties/Presentatie_RTS10_week_1.pdf) | [Opdrachten Week 1.pdf](Opdrachten/Opdrachten_Week_1.pdf) |                             |
-| 2    |                                                          |                                                        | ...volgt nog...                                           |                             |
-| 3    |                                                          |                                                        | ...volgt nog...                                           |                             |
-| 4    |                                                          |                                                        | ...volgt nog...                                           |                             |
-| 5    |                                                          |                                                        | ...volgt nog...                                           |                             |
-| 6    |                                                          |                                                        | ...volgt nog...                                           |                             |
-| 7    |                                                          |                                                        | ...volgt nog...                                           |                             |
-| 8    |                                                          |                                                        | ...volgt nog...                                           |                             |
+| Week | PowerPoint                                               | Pdf                                                    | Opdrachten                                                | Opmerkingen en verwijzingen           |
+| ---- | -------------------------------------------------------- | ------------------------------------------------------ | --------------------------------------------------------- | ------------------------------------- |
+| 1    | [Week1.pptx](Presentaties/Presentatie_RTS10_week_1.pptx) | [Week1.pdf](Presentaties/Presentatie_RTS10_week_1.pdf) | [Opdrachten Week 1.pdf](Opdrachten/Opdrachten_Week_1.pdf) | [LEGv7 Pinky instructieset](LEGv7.md) |
+| 2    |                                                          |                                                        | ...volgt nog...                                           |                                       |
+| 3    |                                                          |                                                        | ...volgt nog...                                           |                                       |
+| 4    |                                                          |                                                        | ...volgt nog...                                           |                                       |
+| 5    |                                                          |                                                        | ...volgt nog...                                           |                                       |
+| 6    |                                                          |                                                        | ...volgt nog...                                           |                                       |
+| 7    |                                                          |                                                        | ...volgt nog...                                           |                                       |
+| 8    |                                                          |                                                        | ...volgt nog...                                           |                                       |
 
 ## Benodigde hardware
 
