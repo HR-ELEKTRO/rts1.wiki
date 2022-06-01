@@ -6,7 +6,7 @@ De LEGv7 Pinlky instructieset is een kleine subset van de ARMv7 16-bit Thumb ins
 
 Alleen de registers R0 t/m R7 en SP, LR, PC en CPSR zijn bruikbaar in de ARMv7 16-bit Thumb instructieset. Regsisters R8 t/m R12 kunnen dus niet gebruikt worden. De encoding van de ARMv7 16-bit Thumb instructieset kun je vinden op p. 129 van de Arm v7-M Architecture Reference Manual: [https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#page=129](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#page=129).
 
-De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
+De LEGv7 Pinlky instructieset bevat 32 instructies ingedeeld in de volgende instructiegroepen:
 
 ## Rekenkundige berekeningen
 
