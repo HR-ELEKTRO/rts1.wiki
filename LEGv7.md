@@ -25,8 +25,7 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
      - `SUBS <Rd>,<Rn>,#<imm3>` [Subtract (3-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDJGF)
   
      - `SUBS <Rdn>,#<imm8>` [Subtract (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDJGF)
-  
-     - 
+
 
 ## Logische bewerkingen
 
