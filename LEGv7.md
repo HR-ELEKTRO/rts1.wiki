@@ -85,15 +85,11 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
 
 - `LDR <Rt>,[<Rn>{,#<imm5>}]` [Load Register (5-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
 
-- `LDR <Rt>,[SP,#<imm8>]` [Load Register (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
-
 - `LDR <Rt>,<label>` [Load Register (literal)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABIFAFG)
 
 - `STR <Rt>,[<Rn>,<Rm>]` [Store Register (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFAAHB)
 
 - `STR <Rt>,[<Rn>{,#<imm5>}]` [Store Register (5-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
-
-- `STR <Rt>,[SP,#<imm8>]` [Store Register (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
 
 ## Spring naar subroutine en return
 
@@ -108,6 +104,10 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
 - `PUSH {<register list>}` [Push Multiple Registers](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBFBDF)
 
 - `POP {<register list>}` [Pop Multiple Registers](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEAAEJ)
+
+- `LDR <Rt>,[SP,#<imm8>]` [Load Register (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
+
+- `STR <Rt>,[SP,#<imm8>]` [Store Register (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
 
 - `SUB SP,SP,#<imm7>` [Subtract (SP minus 7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABDJDIA)
 
