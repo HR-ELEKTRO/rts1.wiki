@@ -17,8 +17,6 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
      - `ADDS <Rd>,<Rn>,#<imm3>` [Add (3-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABIACEB)
   
      - `ADDS <Rdn>,#<imm8>` [Add (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABIACEB)
-  
-     - `ADCS <Rdn>,<Rm>` [Add with Carry](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCHAGB)
 
 - SUB
   
@@ -28,7 +26,7 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
   
      - `SUBS <Rdn>,#<imm8>` [Subtract (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDJGF)
   
-     - `SBCS <Rdn>,<Rm>` [Subtract with Carry](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHECCA)
+     - 
 
 ## Logische bewerkingen
 
@@ -58,7 +56,9 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
 
 ## Vergelijken en springen als ...
 
-- `CMP <Rn>,<Rm>` [Compare](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJEHHE)
+- `CMP <Rn>,<Rm>` [Compare (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJEHHE)
+
+- `CMP <Rn>,#<imm8>` [Compare (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJEHHE)
 
 - `B<c> <label>` [Branch](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDEEJ)
   `<c>` =  [conditie](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#G11.4949511):
@@ -102,8 +102,6 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
 - `BLX <Rm>` [Branch with Link and Exchange](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCHBJH)
 
 - `BX LR` [Branch and Exchange Link Register](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEJAHC)
-
-
 
 ## Stack bewerkingen
 
