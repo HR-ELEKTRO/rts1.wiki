@@ -47,7 +47,7 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
 
 - `MOVS <Rd>,#<imm8>` [Move (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCDEDI)
 
-## Vergelijken met nul en spring
+## Vergelijken met nul en spring voorwaards
 
 - `CBZ <Rn>,<label>` [Compare and Branch on Zero](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHABJG)
 
@@ -90,9 +90,11 @@ De LEGv7 Pinlky instructieset bevat de volgende instructiegroepen:
 
 - `STR <Rt>,[<Rn>{,#<imm5>}]` [Store Register (5-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
 
-## Spring naar subroutine en return
+## Doe niets
 
-- `ADR <Rd>,<label>` [Address to Register](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCEEF)
+- `NOP` [No Operation](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJFGFI)
+
+## Spring naar subroutine en return
 
 - `BLX <Rm>` [Branch with Link and Exchange](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCHBJH)
 
