@@ -85,13 +85,13 @@ De LEGv7 Pinlky instructieset bevat 32 instructies ingedeeld in de volgende inst
 
 - `LDR.N <Rt>,[<Rn>,<Rm>]` [Load Register (register) ](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHDCDB)
 
-- `LDR.N <Rt>,[<Rn>{,#<imm5>}]` [Load Register (5-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
+- `LDR.N <Rt>,[<Rn>{,#<imm7>}]` [Load Register (7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
 
 - `LDR.N <Rt>,<label>` [Load Register (literal)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABIFAFG)
 
 - `STR.N <Rt>,[<Rn>,<Rm>]` [Store Register (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFAAHB)
 
-- `STR.N <Rt>,[<Rn>{,#<imm5>}]` [Store Register (5-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
+- `STR.N <Rt>,[<Rn>{,#<imm7>}]` [Store Register (7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
 
 ## Doe niets
 
@@ -109,10 +109,10 @@ De LEGv7 Pinlky instructieset bevat 32 instructies ingedeeld in de volgende inst
 
 - `POP.N {<register list>}` [Pop Multiple Registers](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEAAEJ)
 
-- `LDR.N <Rt>,[SP,#<imm8>]` [Load Register (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
+- `LDR.N <Rt>,[SP,#<imm10>]` [Load Register (10-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
 
-- `STR.N <Rt>,[SP,#<imm8>]` [Store Register (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
+- `STR.N <Rt>,[SP,#<imm10>]` [Store Register (10-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
 
-- `SUB.N SP,SP,#<imm7>` [Subtract (SP minus 7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABDJDIA)
+- `SUB.N SP,SP,#<imm9>` [Subtract (SP minus 9-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABDJDIA)
 
-- `ADD.N SP,SP,#<imm7>` [ADD (SP plus 7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFIGFA)
+- `ADD.N SP,SP,#<imm9>` [Add (SP plus 9-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFIGFA)
