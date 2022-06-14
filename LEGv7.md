@@ -15,52 +15,52 @@ De LEGv7 Pinlky instructieset bevat 32 instructies ingedeeld in de volgende inst
 
 - ADD
   
-     - `ADDS.N <Rd>,<Rn>,<Rm>` [Add (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHBCEE)
+     - `ADDS.N <Rd>, <Rn>, <Rm>` [Add (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHBCEE)
   
-     - `ADDS.N <Rd>,<Rn>,#<imm3>` [Add (3-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABIACEB)
+     - `ADDS.N <Rd>, <Rn>, #<imm3>` [Add (3-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABIACEB)
   
-     - `ADDS.N <Rdn>,#<imm8>` [Add (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABIACEB)
+     - `ADDS.N <Rdn>, #<imm8>` [Add (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABIACEB)
 
 - SUB
   
-     - `SUBS.N <Rd>,<Rn>,<Rm>` [Subtract (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFGCAF)
+     - `SUBS.N <Rd>, <Rn>, <Rm>` [Subtract (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFGCAF)
   
-     - `SUBS.N <Rd>,<Rn>,#<imm3>` [Subtract (3-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDJGF)
+     - `SUBS.N <Rd>, <Rn>, #<imm3>` [Subtract (3-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDJGF)
   
-     - `SUBS.N <Rdn>,#<imm8>` [Subtract (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDJGF)
+     - `SUBS.N <Rdn>, #<imm8>` [Subtract (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDJGF)
 
 
 ## Logische bewerkingen
 
-- `ANDS.N <Rdn>,<Rm>` [Bitwise AND](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.Chddbdhf)
+- `ANDS.N <Rdn>, <Rm>` [Bitwise AND](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.Chddbdhf)
 
-- `ORRS.N <Rdn>,<Rm>` [Bitwise OR](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCDIJJ)
+- `ORRS.N <Rdn>, <Rm>` [Bitwise OR](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCDIJJ)
 
-- `EORS.N <Rdn>,<Rm>` [Bitwise EXOR](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHJDCJ)
+- `EORS.N <Rdn>, <Rm>` [Bitwise EXOR](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHJDCJ)
 
 ## Schuif-bewerkingen
 
-- `LSLS.N <Rd>,<Rm>,#<imm5>` [Logical Shift Left (5-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBDBAJ)
+- `LSLS.N <Rd>, <Rm>, #<imm5>` [Logical Shift Left (5-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBDBAJ)
 
-- `LSRS.N <Rd>,<Rm>,#<imm5>` [Logical Shift Right (5-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJHFCB)
+- `LSRS.N <Rd>, <Rm>, #<imm5>` [Logical Shift Right (5-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJHFCB)
 
 ## Kopiëren
 
-- `MOVS.N <Rd>,<Rm>` [Move (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJFFII)
+- `MOVS.N <Rd>, <Rm>` [Move (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJFFII)
 
-- `MOVS.N <Rd>,#<imm8>` [Move (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCDEDI)
+- `MOVS.N <Rd>, #<imm8>` [Move (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCDEDI)
 
 ## Vergelijken met nul en spring voorwaards
 
-- `CBZ.N <Rn>,<label>` [Compare and Branch on Zero](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHABJG)
+- `CBZ.N <Rn>, <label>` [Compare and Branch on Zero](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHABJG)
 
-- `CBNZ.N <Rn>,<label>` [Compare and Branch on Non-Zero](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHABJG)
+- `CBNZ.N <Rn>, <label>` [Compare and Branch on Non-Zero](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHABJG)
 
 ## Vergelijken en springen als ...
 
-- `CMP.N <Rn>,<Rm>` [Compare (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFGDAI)
+- `CMP.N <Rn>, <Rm>` [Compare (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFGDAI)
 
-- `CMP.N <Rn>,#<imm8>` [Compare (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJEHHE)
+- `CMP.N <Rn>, #<imm8>` [Compare (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABJEHHE)
 
 - `B<c>.N <label>` [Branch](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDEEJ)
   `<c>` =  [conditie](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#G11.4949511):
@@ -83,15 +83,15 @@ De LEGv7 Pinlky instructieset bevat 32 instructies ingedeeld in de volgende inst
 
 ## Lezen en schrijven in het geheugen
 
-- `LDR.N <Rt>,[<Rn>,<Rm>]` [Load Register (register) ](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHDCDB)
+- `LDR.N <Rt>, [<Rn>, <Rm>]` [Load Register (register) ](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHDCDB)
 
-- `LDR.N <Rt>,[<Rn>{,#<imm7>}]` [Load Register (7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
+- `LDR.N <Rt>, [<Rn>, #<imm7>]` [Load Register (7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
 
-- `LDR.N <Rt>,<label>` [Load Register (literal)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABIFAFG)
+- `LDR.N <Rt>, =<label>` [Load Register (literal)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABIFAFG)
 
-- `STR.N <Rt>,[<Rn>,<Rm>]` [Store Register (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFAAHB)
+- `STR.N <Rt>, [<Rn>, <Rm>]` [Store Register (register)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFAAHB)
 
-- `STR.N <Rt>,[<Rn>{,#<imm7>}]` [Store Register (7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
+- `STR.N <Rt>, [<Rn>, #<imm7>]` [Store Register (7-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
 
 ## Doe niets
 
@@ -109,10 +109,10 @@ De LEGv7 Pinlky instructieset bevat 32 instructies ingedeeld in de volgende inst
 
 - `POP.N {<register list>}` [Pop Multiple Registers](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEAAEJ)
 
-- `LDR.N <Rt>,[SP,#<imm10>]` [Load Register (10-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
+- `LDR.N <Rt>, [SP, #<imm10>]` [Load Register (10-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHCCAG)
 
-- `STR.N <Rt>,[SP,#<imm10>]` [Store Register (10-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
+- `STR.N <Rt>, [SP, #<imm10>]` [Store Register (10-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABBECBC)
 
-- `SUB.N SP,SP,#<imm9>` [Subtract (SP minus 9-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABDJDIA)
+- `SUB.N SP, SP, #<imm9>` [Subtract (SP minus 9-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABDJDIA)
 
-- `ADD.N SP,SP,#<imm9>` [Add (SP plus 9-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFIGFA)
+- `ADD.N SP, SP, #<imm9>` [Add (SP plus 9-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABFIGFA)
