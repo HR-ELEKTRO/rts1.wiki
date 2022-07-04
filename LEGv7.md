@@ -50,7 +50,7 @@ De LEGv7 Pinlky instructieset bevat 32 instructies ingedeeld in de volgende inst
 
 - `MOVS.N <Rd>, #<imm8>` [Move (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABCDEDI)
 
-## Vergelijken met nul en spring voorwaards
+## Vergelijken met nul en spring voorwaarts
 
 - `CBZ.N <Rn>, <label>` [Compare and Branch on Zero](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABHABJG)
 
