@@ -1,7 +1,7 @@
 # LEGv7 Pinky instructieset
 
 De LEGv7 Pinky instructieset is een kleine subset van de ARMv7 16-bit Thumb instructieset. Programma's geschreven in LEGv7 Pinky kunnen geassembleerd worden in de STM32Cube IDE met de daarin aanwezige [GNU assembler](https://sourceware.org/binutils/docs-2.38/as.pdf) en uitgevoerd worden op een STM32.
-Alle instructie in deze instructieset eindigen op `.N` dit zorgt ervoor dat de assembler een foutmelding geeft als de instructie niet in 16 bits past.
+Alle instructies in deze instructieset eindigen op `.N` dit zorgt ervoor dat de assembler een foutmelding geeft als de instructie niet in 16 bits past.
 De instructie `CMP.N` en alle instructies die eindigen op `S.N` werken de flags in het CPSR register bij.
 De overige instructies werken de flags niet bij. 
 
