@@ -1,6 +1,10 @@
 # LEGv7 Pinky instructieset
 
-De LEGv7 Pinky instructieset is een kleine subset van de ARMv7 16-bit Thumb instructieset. Programma's geschreven in LEGv7 Pinky kunnen geassembleerd worden in de STM32Cube IDE met de daarin aanwezige [GNU assembler](https://sourceware.org/binutils/docs-2.38/as.pdf) en uitgevoerd worden op een STM32.
+De LEGv7 Pinky instructieset is een kleine subset van de ARMv7 16-bit Thumb instructieset. 
+
+Een uitgebreide beschrijving van de LEGv7 architectuur en de Pinky instructieset vind je in dit document: [De LEGv7 architectuur en de Pinky instructieset](LEGv7/LEGv7-Pinky_ebook.pdf). Op deze pagina vind je een (zeer) korte samenvatting van dit document met links naar de brondocumentatie de [Arm v7-M Architecture Reference Manual](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f).
+
+Programma's geschreven in LEGv7 Pinky kunnen geassembleerd worden in de STM32Cube IDE met de daarin aanwezige [GNU assembler](https://sourceware.org/binutils/docs-2.38/as.pdf) en uitgevoerd worden op een STM32.
 Alle instructies in deze instructieset eindigen op `.N` dit zorgt ervoor dat de assembler een foutmelding geeft als de instructie niet in 16 bits past.
 De instructie `CMP.N` en alle instructies die eindigen op `S.N` werken de flags in het CPSR register bij.
 De overige instructies werken de flags niet bij. 
@@ -28,7 +32,6 @@ De LEGv7 Pinlky instructieset bevat 32 instructies ingedeeld in de volgende inst
      - `SUBS.N <Rd>, <Rn>, #<imm3>` [Subtract (3-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDJGF)
   
      - `SUBS.N <Rdn>, #<imm8>` [Subtract (8-bit immediate)](https://documentation-service.arm.com/static/606dc36485368c4c2b1bf62f#E11.BABEDJGF)
-
 
 ## Logische bewerkingen
 
