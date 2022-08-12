@@ -8,8 +8,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Cursushandleiding
 
-- [Cursushandleiding_RTS10.pdf](Cursushandleiding/Cursushandleiding_RTS10.pdf) om dubbelzijdig af te drukken.
 - [Cursushandleiding_RTS10_ebook.pdf](Cursushandleiding/Cursushandleiding_RTS10_ebook.pdf) om online te bekijken.
+- [Cursushandleiding_RTS10.pdf](Cursushandleiding/Cursushandleiding_RTS10.pdf) om dubbelzijdig af te drukken.
 
 ## Voor je begint: pas je browserinstellingen aan!
 
@@ -23,16 +23,16 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 ## Weekplanning
 
-| Week | PowerPoint                                    | Pdf                                         | Opdrachten                                                | Opmerkingen en verwijzingen                                                                                                                                                            |
-| ---- | --------------------------------------------- | ------------------------------------------- | --------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1    | [Week_1.pptx](Presentaties/RTS10_Week_1.pptx) | [Week_1.pdf](Presentaties/RTS10_Week_1.pdf) | [Opdrachten Week 1.pdf](Opdrachten/Opdrachten_Week_1.pdf) | [LEGv7 Pinky instructieset](LEGv7.md)                                                                                                                                                  |
-| 2    |                                               |                                             | [Opdrachten Week 2.pdf](Opdrachten/Opdrachten_Week_2.pdf) | [Eindopdracht_1.pdf](Eindopsdracht_1/Eindopsdracht_1.pdf) om dubbelzijdig af te drukken. [Eindopsdracht_1_ebook.pdf](Eindopsdracht_1/Eindopsdracht_1_ebook.pdf) om online te bekijken. |
-| 3    |                                               |                                             | ...volgt nog...                                           |                                                                                                                                                                                        |
-| 4    |                                               |                                             | ...volgt nog...                                           |                                                                                                                                                                                        |
-| 5    |                                               |                                             | ...volgt nog...                                           |                                                                                                                                                                                        |
-| 6    |                                               |                                             | ...volgt nog...                                           |                                                                                                                                                                                        |
-| 7    |                                               |                                             | ...volgt nog...                                           |                                                                                                                                                                                        |
-| 8    |                                               |                                             | ...volgt nog...                                           |                                                                                                                                                                                        |
+| Week | PowerPoint                                    | Pdf                                         | Opdrachten                                                | Opmerkingen en verwijzingen                                                                   |
+| ---- | --------------------------------------------- | ------------------------------------------- | --------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| 1    | [Week_1.pptx](Presentaties/RTS10_Week_1.pptx) | [Week_1.pdf](Presentaties/RTS10_Week_1.pdf) | [Opdrachten Week 1.pdf](Opdrachten/Opdrachten_Week_1.pdf) | [LEGv7 Pinky instructieset](LEGv7.md)                                                         |
+| 2    |                                               |                                             | [Opdrachten Week 2.pdf](Opdrachten/Opdrachten_Week_2.pdf) | [Eindopsdracht_1_ebook.pdf](Eindopsdracht_1/Eindopsdracht_1_ebook.pdf) om online te bekijken. |
+| 3    |                                               |                                             | [Opdrachten Week 3.pdf](Opdrachten/Opdrachten_Week_3.pdf) |                                                                                               |
+| 4    |                                               |                                             | ...volgt nog...                                           |                                                                                               |
+| 5    |                                               |                                             | ...volgt nog...                                           |                                                                                               |
+| 6    |                                               |                                             | ...volgt nog...                                           |                                                                                               |
+| 7    |                                               |                                             | ...volgt nog...                                           |                                                                                               |
+| 8    |                                               |                                             | ...volgt nog...                                           |                                                                                               |
 
 ## Benodigde hardware
 
