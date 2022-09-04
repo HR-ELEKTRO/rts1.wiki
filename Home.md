@@ -56,7 +56,7 @@ We maken bij RTS10 gebruik van:
 
 ## Literatuur
 
-- Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf. In dit gratis boek kun je gedetailleerde informatie over C vinden.
+- Jens Gustedt. *Modern C.* 2de ed. Manning Publications, 2019. ISBN: 978-1-61729-581-2. URL: [https://hal.inria.fr/hal-02383654/document](https://hal.inria.fr/hal-02383654/document). In dit gratis boek kun je gedetailleerde informatie over C vinden.
 - Edward Ashford Lee en Sanjit Arunkumar Seshia. *Introduction to Embedded Systems - A Cyber-Physical Systems Approach.* Second Edition, [version 2.2](https://ptolemy.berkeley.edu/books/leeseshia/releases/LeeSeshia_DigitalV2_2.pdf). MITPress, 2017. ISBN: 978-0-262-*53381*-2. URL: [Lee and Seshia, Introduction to Embedded Systems](http://leeseshia.org/)
 - Ken Tindell en Hans Hansson. *Real-time Systems and Fixed Priority Scheduling.* 1995. URL: [https://www.it.uu.se/edu/course/homepage/realtid/ht06/Realtime_Compendium.pdf](Books/Realtime_Compendium.pdf)
 - ...
