@@ -1,10 +1,10 @@
 # Using bit-banding in Cortex-M4 microcontrollers; CMSIS style
 
-Cortex-M4 processors optionally have a memory map in which so-called "bit-banding" is included. If this is the case, then certain parts of the memory map can also be addressed on a bit-by-bit basis. Each bit in e.g. the `AHB1ENR` register is then readable or writable through another so-called alias address. The necessary information can be found in [Section 2.3.3 of RM0383](https://www.st.com/resource/en/reference_manual/rm0383-stm32f411xce-advanced-armbased-32bit-mcus-stmicroelectronics.pdf#%5B%7B%22num%22%3A43%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C67%2C420%2Cnull%5D). A little more extensive information can be found in [Section 2.2.5 of the Cortex-M4 Devices Generic User Guide](https://documentation-service.arm.com/static/5f2ac76d60a93e65927bbdc5#G5.1049941) from Arm<sup>1</sup>. 
+Cortex-M4 processors optionally have a memory map in which so-called "bit-banding" is included. If this is the case, then certain parts of the memory map can also be addressed on a bit-by-bit basis. Each bit in e.g. the `AHB1ENR` register is then readable or writable through another so-called alias address. The necessary information can be found in [Section 2.3.3 of RM0383](https://www.st.com/resource/en/reference_manual/rm0383-stm32f411xce-advanced-armbased-32bit-mcus-stmicroelectronics.pdf#%5B%7B%22num%22%3A43%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C67%2C420%2Cnull%5D). More extensive information can be found in [Section 2.2.5 of the Cortex-M4 Devices Generic User Guide](https://documentation-service.arm.com/static/5f2ac76d60a93e65927bbdc5#G5.1049941) from Arm<sup>1</sup>. 
 
 Arm defined the [CMSIS](https://arm-software.github.io/CMSIS_5/General/html/index.html) (Common Microcontroller Software Interface Standard). This API enables consistent device support by providing simple software interfaces to the processor and the peripherals. But as far as I know, it doesn't supports bit-banding.
 
-There is a relatively easy way to expand the CMSIS [Core(M)](https://arm-software.github.io/CMSIS_5/Core/html/index.html) include files to support bit-banding. As an example I will present a simple program that makes the blue LED blink on the [STM32F411E-DISCO](https://www.st.com/resource/en/user_manual/dm00148985-discovery-kit-with-stm32f411ve-mcu-stmicroelectronics.pdf) board. The microcontroller on this board, the STM32F411VET6, features bit-banding. The program needs to execute the following steps:
+There is a relatively easy way to expand the CMSIS [Core(M)](https://arm-software.github.io/CMSIS_5/Core/html/index.html) include files to support bit-banding. As an example I will present a simple program that makes the blue LED blink on the [STM32F411E-DISCO](https://www.st.com/resource/en/user_manual/dm00148985-discovery-kit-with-stm32f411ve-mcu-stmicroelectronics.pdf) board. The microcontroller on this board, the STM32F411VET6, has support for bit-banding. The program needs to execute the following steps:
 
 1. enable the clock of the GPIOD module by setting the `GPIODEN` bit within the `AHB1ENR` register of the RCC (Reset and clock control) module;
 
@@ -24,7 +24,7 @@ If we don't want to affect the other bits in the `AHB1ENR` register of the RCC m
 RCC->AHB1ENR |= RCC_AHB1ENR_GPIODEN;
 ```
 
-This instructions first reads the `AHB1ENR` register, performs the bitwise OR, and finally writes the result back to the `AHB1ENR` register. Using bit-banding we can perform this action by a single write to the alias address of the `GPIODEN` bit within the `AHB1ENR` register. But the CMSIS doesn't support this. It is relatively simple to add this. The procedure is as follows:
+This instruction reads the `AHB1ENR` register, performs a bitwise OR, and finally writes the result back to the `AHB1ENR` register. Using bit-banding we could achieve the same with a single write to the alias address of the `GPIODEN` bit within the `AHB1ENR` register. Unfortunately, CMSIS doesn't natively support this. It is relatively easy to add bit-banding support. The procedure is as follows:
 
 1. find the type of the pointer `RCC` in the CMSIS header file: `((RCC_TypeDef *) RCC_BASE`;
 
@@ -83,7 +83,7 @@ The addresses `PERIPH_BB_BASE`, `RCC_BASE`, and `PERIPH_BASE` are already define
 #define RCC_BB ((RCC_BB_TypeDef *) RCC_ALIAS_BASE)
 ```
 
-Now, we can set the `GPIODEN` bit within the `AHB1ENR` register of the RCC module without affecting the other bits in this register in CMSIS style, as follows:
+We can now set the `GPIODEN` bit within the `AHB1ENR` register without affecting the other bits in in CMSIS style:
 
 ```c
 RCC_BB->AHB1ENR[RCC_AHB1ENR_GPIODEN_Pos] = 1;
