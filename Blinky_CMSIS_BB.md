@@ -2,7 +2,7 @@
 
 Cortex-M4 processors optionally have a memory map in which so-called "bit-banding" is included. If this is the case, then certain parts of the memory map can also be addressed on a bit-by-bit basis. Each bit in e.g. the `AHB1ENR` register is then readable or writable through another so-called alias address. The necessary information can be found in [Section 2.3.3 of RM0383](https://www.st.com/resource/en/reference_manual/rm0383-stm32f411xce-advanced-armbased-32bit-mcus-stmicroelectronics.pdf#%5B%7B%22num%22%3A43%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C67%2C420%2Cnull%5D). More extensive information can be found in [Section 2.2.5 of the Cortex-M4 Devices Generic User Guide](https://documentation-service.arm.com/static/5f2ac76d60a93e65927bbdc5#G5.1049941) from Arm<sup>1</sup>. 
 
-Arm defined the [CMSIS](https://arm-software.github.io/CMSIS_5/General/html/index.html) (Common Microcontroller Software Interface Standard). This API enables consistent device support by providing simple software interfaces to the processor and the peripherals. But as far as I know, it doesn't supports bit-banding.
+Arm defined the [CMSIS](https://arm-software.github.io/CMSIS_5/General/html/index.html) (Common Microcontroller Software Interface Standard). This API enables consistent device support by providing simple software interfaces to the processor and the peripherals. But as far as I know, it doesn't support bit-banding.
 
 There is a relatively easy way to expand the CMSIS [Core(M)](https://arm-software.github.io/CMSIS_5/Core/html/index.html) include files to support bit-banding. As an example I will present a simple program that makes the blue LED blink on the [STM32F411E-DISCO](https://www.st.com/resource/en/user_manual/dm00148985-discovery-kit-with-stm32f411ve-mcu-stmicroelectronics.pdf) board. The microcontroller on this board, the STM32F411VET6, has support for bit-banding. The program needs to execute the following steps:
 
@@ -10,13 +10,13 @@ There is a relatively easy way to expand the CMSIS [Core(M)](https://arm-softwar
 
 2. configure I/O pin PD15 as an output by setting one bit, and clearing one bit in the `MODER` register of the GPIOD module;
 
-3. turn the led on by setting bit 15 of the `ODR` register of the GPIOD module;
+3. turn the LED on by setting bit 15 of the `ODR` register of the GPIOD module;
 
 4. repeat forever:
    
       4a. wait a moment;
    
-      4b. toggle the led by inverting the value of bit 15 of the `ODR` register of the GPIOD module.
+      4b. toggle the LED by inverting the value of bit 15 of the `ODR` register of the GPIOD module.
 
 If we don't want to affect the other bits in the `AHB1ENR` register of the RCC module we can set the `GPIODEN` bit within this register using CMSIS, as follows:
 
@@ -83,7 +83,7 @@ The addresses `PERIPH_BB_BASE`, `RCC_BASE`, and `PERIPH_BASE` are already define
 #define RCC_BB ((RCC_BB_TypeDef *) RCC_ALIAS_BASE)
 ```
 
-We can now set the `GPIODEN` bit within the `AHB1ENR` register without affecting the other bits in in CMSIS style:
+We can now set the `GPIODEN` bit within the `AHB1ENR` register without affecting the other bits in CMSIS style:
 
 ```c
 RCC_BB->AHB1ENR[RCC_AHB1ENR_GPIODEN_Pos] = 1;
