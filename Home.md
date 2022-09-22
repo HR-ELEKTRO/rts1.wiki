@@ -1,3 +1,4 @@
+<!-- LTeX: language=nl -->
 # Real-Time Systems
 
 In dit repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de cursus RTS10 (Real-Time Systems) van de minor Embedded Systems van de Hogeschool Rotterdam gebruikt worden.
@@ -11,7 +12,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 - [Cursushandleiding_RTS10_ebook.pdf](Cursushandleiding/Cursushandleiding_RTS10_ebook.pdf) om online te bekijken.
 - [Cursushandleiding_RTS10.pdf](Cursushandleiding/Cursushandleiding_RTS10.pdf) om dubbelzijdig af te drukken.
 
-## Voor je begint: pas je browserinstellingen aan!
+## Voor je begint: pas je browserinstellingen aan!lenen
 
 In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van links naar specifieke locaties in andere pdf-bestanden. Om dit te laten werken is het nodig om je browserinstellingen aan te passen.
 
@@ -37,12 +38,12 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 ## Benodigde hardware
 
-We maken bij RTS10 gebruik van het [STM32F411E-DISCO](https://www.st.com/resource/en/user_manual/dm00148985-discovery-kit-with-stm32f411ve-mcu-stmicroelectronics.pdf) ontwikkelbord. Dit kun je op de hogeschool aanschaffen. 
+We maken bij RTS10 gebruik van het [STM32F411E-DISCO](https://www.st.com/resource/en/user_manual/dm00148985-discovery-kit-with-stm32f411ve-mcu-stmicroelectronics.pdf) ontwikkelbord. Dit kun je op de hogeschool lenen. 
 
 ![](STM32F411-DISCO.webp)
 
 Om de tijdsduur van digitale signalen nauwkeurig te meten raden wij je aan zelf een eenvoudige logic analyser aan te schaffen (er is een beperkt aantal logic analysers op school beschikbaar om uit te lenen).
-Het is van belang dat de logic analyser te gebruiken is met de software van *Saleae*. Enkele opties zijn:
+Het is van belang dat de logic analyser te gebruiken is met de [software van *Saleae*](https://www.saleae.com/downloads/). Enkele opties zijn:
 
 - [Usb Logic Scm 24Mhz 8 Kanaals 24M/Seconden Logic Analyzer Debugger Voor Arm Fpga Logic Analyzer Logic 24M 8CH|Oscilloscopes| - AliExpress](https://nl.aliexpress.com/item/32873970588.html?spm=a2g0o.productlist.0.0.107612f1knk3BA&algo_pvid=d24d929a-c3d1-4b84-98bd-a651cc17ed20&algo_exp_id=d24d929a-c3d1-4b84-98bd-a651cc17ed20-0);
 - [AZDelivery Logische Analyser 8 CH, 24MHz USB kabel compatibel met Arduino inclusief E-Book! : Amazon.nl: Elektronica](https://www.amazon.nl/AZDelivery-Logische-Analyser-compatibel-inclusief/dp/B01MUFRHQ2/ref=sr_1_1_sspa?__mk_nl_NL=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=logic%2Banalyzer&qid=1629962976&sr=8-1-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzTlA4Q0NUMDVGTE9XJmVuY3J5cHRlZElkPUEwMzE5NDU5MkM1OTg3STRKTUgyViZlbmNyeXB0ZWRBZElkPUEwMTAxODAyTUMwMTA2UFlKR1pQJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ&th=1).
@@ -51,7 +52,7 @@ Het is van belang dat de logic analyser te gebruiken is met de software van *Sal
 
 We maken bij RTS10 gebruik van:
 
-- *...volgt nog...*
+- STM32CubeIDE, de IDE van STMicroelectronics. Deze is gratis te downloaden vanaf de [STM32CubeIDE download pagina](https://www.st.com/en/development-tools/stm32cubeide.html).
 - De software voor de logic analyser kun je vinden in Liquit en op [https://www.saleae.com/downloads/](https://www.saleae.com/downloads/).
 
 ## Literatuur
