@@ -66,6 +66,7 @@ We maken bij RTS10 gebruik van:
 
 - Een gedetailleerde (Engelstalige) FAQ over de programmeertaal C is beschikbaar op: [comp.lang.c Frequently Asked Questions](http://c-faq.com/).
 - Veel gedetailleerde informatie over C kun je ook vinden op: [C reference - cppreference.com](http://en.cppreference.com/w/c).
-- [POSIX API: The Open Group Base Specifications Issue 7, 2018 edition IEEE Std 1003.1™-2017 (Revision of IEEE Std 1003.1-2008)](https://pubs.opengroup.org/onlinepubs/9699919799/)
-- [Using bit-banding in Cortex-M4 microcontrollers; CMSIS style](https://bitbucket.org/HR_ELEKTRO/rts10/wiki/Blinky_CMSIS_BB)
+- [POSIX API: The Open Group Base Specifications Issue 7, 2018 edition IEEE Std 1003.1™-2017 (Revision of IEEE Std 1003.1-2008)](https://pubs.opengroup.org/onlinepubs/9699919799/).
+- [Using bit-banding in Cortex-M4 microcontrollers; CMSIS style](Blinky_CMSIS_BB.md).
+- [Using pthreads in STM32CubeIDE](pthread.md).
 - ...
