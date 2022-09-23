@@ -3,7 +3,7 @@
 # Using pthreads in STM32CubeIDE
 
 The Portable Operating System Interface ([POSIX](https://pubs.opengroup.org/onlinepubs/9699919799/)) is a family of standards specified by the [IEEE](https://standards.ieee.org/ieee/1003.1/7700/) Computer Society for maintaining compatibility between operating systems.
-POSIX threads ([pthreads]([pthreads](https://en.wikipedia.org/wiki/POSIX_Threads))) are a standard for creating threads in C. 
+POSIX threads ([pthreads](https://en.wikipedia.org/wiki/POSIX_Threads)) are a standard for creating threads in C. 
 STM32CubeIDE comes with a built-in support for [FreeRTOS](https://www.freertos.org/). 
 However, it does not support pthreads out of the box. 
 There is a standard [POSIX API](https://www.freertos.org/FreeRTOS-Plus/FreeRTOS_Plus_POSIX/index.html) available for FreeRTOS which can be used to define tasks and inter task communication.
@@ -30,7 +30,7 @@ This zip file contains the following projects:
 - **mqueue**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mqueue.c) shows how to use a message queue to communicate between threads.
 - **mqueue_array**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mqueue_array.c) shows how to use a message queue to transfer an array of integers from one thread to another.
 - **mqueue_struct**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mqueue_struct.c) shows how to use a message queue to transfer a structure from one thread to another.
-- **mqueue_prio**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mqueue_prio.c) shows that the implementation of mqueue in FreeRTOS doesn't support priority. The msg_prio argument is iggnored, see [https://docs.aws.amazon.com/freertos/latest/lib-ref/html2/posix/mqueue_8h.html#a753177f77f6eec2a80b57e8a68b36bed](https://docs.aws.amazon.com/freertos/latest/lib-ref/html2/posix/mqueue_8h.html#a753177f77f6eec2a80b57e8a68b36bed).
+- **mqueue_prio**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mqueue_prio.c) shows that the implementation of mqueue in FreeRTOS doesn't support priority. The msg_prio argument is iggnored, see [https://docs.aws.amazon.com/freertos/latest/lib-ref/html2/posix/mqueue_8h.html#a753177f77f6eec2a80b57e8a68b36bed](https://aws.github.io/amazon-freertos/202107.00/html2/posix/mqueue_8h.html#a753177f77f6eec2a80b57e8a68b36bed).
 
 ## Copying and modifying the example projects
 
