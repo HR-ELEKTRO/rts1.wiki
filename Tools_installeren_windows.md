@@ -57,9 +57,10 @@ Pak ergens uit, voeg bin map toe aan pad. (tijdelijk met `PS> env:PATH += ';C:/m
 
 ```powershell
 PS > cargo generate --git https://bitbucket.org/HR_ELEKTRO/rts10_projects.git rust_quick_start
-Project Name : rust-quick-start
+Project Name : <jouw_project_naam>
 PS > rustup target add thumbv7em-none-eabihf
-PS > cd rust-quick-start
-PS > cargo build --example hello
+PS > rustup toolchain install nightly
+PS > rustup default nightly
+PS > code ./<jouw_project_naam>
 ```
-Als dat compileert dan kun je de repositry folder openen in VS Code. Met F5 wordt de firmware naar de STM32 geschreven en kun je het debuggen.
+In VS Code kun je direct op F5 drukken om het project te compileren en te debuggen.
