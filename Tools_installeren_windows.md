@@ -2,10 +2,10 @@
 
 # Rust en IDE installeren op windows (Week 7)
 
-Alles wordt uitgevoerd in de pwowershell
+Alles wordt uitgevoerd in de PowerShell
 
 ## git
-Mocht je nog geen git hebben geinstalleerd dan kun je dit doen met het commando
+Mocht je nog geen git hebben geïnstalleerd dan kun je dit doen met het commando
 ```powershell
 PS > winget install git
 ```
@@ -15,17 +15,17 @@ PS > winget install git
 PS > winget install --id Microsoft.VisualStudio.2019.BuildTools
 ```
 
-open VisualStudio installer -> modify build tools -> individual components -> selecteer "MSVC v142 - vs 2019 C++ x64/x86 build tools" en "C++ CMake tools for Windows"
+Open Visual Studio installer -> modify build tools -> individual components -> selecteer "MSVC v142 - vs 2019 C++ x64/x86 build tools", "Windows 10 SDK" en "C++ CMake tools for Windows"
 
-Eventueel de computer opnieuwe opstarten als hierom wordt gevraagd.
+Eventueel de computer opnieuw opstarten als hierom wordt gevraagd.
 
-## Visual studio code
+## Visual Studio Code
 
 ```powershell
 PS > winget install --id Microsoft.VisualStudioCode
 ```
 
-Installeer ook de VS Code extenties:
+Installeer ook de Visual Studio Code extensies:
 - rust-analyzer
 - cortex-debug
 
@@ -37,7 +37,7 @@ PS > winget install --id Rustlang.Rustup
 
 # Embedded software installeren (Week 8)
 
-## ARM cross compiler en GDB
+## ARM Cross Compiler en GDB
 
 ```powershell
 PS > winget install --id Arm.GnuArmEmbeddedToolchain
@@ -50,7 +50,7 @@ Pak cargo-generate.exe uit naar ~\.rustup\toolchains\stable-x86_64-pc-windows-ms
 
 ## openocd
 
-Dowload laatste windows versie van https://github.com/xpack-dev-tools/openocd-xpack/releases/
+Download laatste windows versie van https://github.com/xpack-dev-tools/openocd-xpack/releases/
 Pak ergens uit, voeg bin map toe aan pad. (tijdelijk met `PS> env:PATH += ';C:/mijn/pad/bin' `)
 
 # Project importeren en debuggen
