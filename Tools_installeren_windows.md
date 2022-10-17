@@ -26,8 +26,9 @@ PS > winget install --id Microsoft.VisualStudioCode
 ```
 
 Installeer ook de Visual Studio Code extensies:
-- rust-analyzer
-- cortex-debug
+
+-    rust-analyzer
+-    cortex-debug
 
 ## Rust zelf
 
