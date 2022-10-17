@@ -59,9 +59,9 @@ Pak ergens uit, voeg bin map toe aan pad. (tijdelijk met `PS> env:PATH += ';C:/m
 ```powershell
 PS > cargo generate --git https://bitbucket.org/HR_ELEKTRO/rts10_projects.git rust_quick_start
 Project Name : <jouw_project_naam>
-PS > rustup target add thumbv7em-none-eabihf
 PS > rustup toolchain install nightly
 PS > rustup default nightly
+PS > rustup target add thumbv7em-none-eabihf
 PS > code ./<jouw_project_naam>
 ```
 In VS Code kun je direct op F5 drukken om het project te compileren en te debuggen.
