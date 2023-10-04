@@ -12,10 +12,10 @@ PS > winget install git
 
 ## ms build tools
 ```powershell
-PS > winget install --id Microsoft.VisualStudio.2019.BuildTools
+PS > winget install --id Microsoft.VisualStudio.2022.BuildTools
 ```
 
-Open Visual Studio installer -> modify build tools -> individual components -> selecteer "MSVC v142 - vs 2019 C++ x64/x86 build tools", "Windows 10 SDK" en "C++ CMake tools for Windows"
+Open Visual Studio installer -> modify build tools -> individual components -> selecteer "MSVC v143 - VS 2022 C++ x64/x86 build tools (Latest)", "Windows 11 SDK" en "C++ CMake tools for Windows"
 
 Eventueel de computer opnieuw opstarten als hierom wordt gevraagd.
 
