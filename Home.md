@@ -37,6 +37,15 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 | 7 | [Week_7.pptx](Presentaties/RTS10_Week_7.pptx) | [Week_7.pdf](Presentaties/RTS10_Week_7.pdf) | [Opdrachten Week 7.pdf](Opdrachten/Opdrachten_Week_7.pdf) | |
 | 8 | [Week_8.pptx](Presentaties/RTS10_Week_8.pptx) | [Week_8.pdf](Presentaties/RTS10_Week_8.pdf)| [Opdrachten Week 8.pdf](Opdrachten/Opdrachten_Week_8.pdf) | |
 
+## Verslagen
+
+RTS10 wordt getoetst op basis van verschillende praktische opdrachten. De resultaten van deze opdrachten worden vastgelegd in 3 verslagen die afzonderlijk worden beoordeeld. Meer informatie vind je in de [cursushandleiding](Cursushandleiding/Cursushandleiding_RTS10_ebook.pdf#section.5).
+De nakijkmodellen voor de verschillende verslagen vind je hier:
+
+- [Nakijkmodel verslag 1](Nakijkmodellen/Nakijkmodel_verslag_1.pdf)
+- [Nakijkmodel verslag 2](Nakijkmodellen/Nakijkmodel_verslag_2.pdf)
+- Nakijkmodel verslag 3 (nog niet beschikbaar)
+
 ## Benodigde hardware
 
 We maken bij RTS10 gebruik van het [STM32F411E-DISCO](https://www.st.com/resource/en/user_manual/dm00148985-discovery-kit-with-stm32f411ve-mcu-stmicroelectronics.pdf) ontwikkelbord. Dit kun je op de hogeschool lenen. 
