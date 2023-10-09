@@ -44,7 +44,7 @@ De nakijkmodellen voor de verschillende verslagen vind je hier:
 
 - [Nakijkmodel verslag 1](Nakijkmodellen/Nakijkmodel_verslag_1.pdf)
 - [Nakijkmodel verslag 2](Nakijkmodellen/Nakijkmodel_verslag_2.pdf)
-- Nakijkmodel verslag 3 (nog niet beschikbaar)
+- [Nakijkmodel verslag 3](Nakijkmodellen/Nakijkmodel_verslag_3.pdf)
 
 ## Benodigde hardware
 
