@@ -46,6 +46,12 @@ PS > winget install --id Arm.GnuArmEmbeddedToolchain
 
 ## cargo generate
 
+```powershell
+PS > cargo install cargo-generate
+```
+Dit zal cargo-generate installeren in de huidige toolchain.
+
+Mocht dat commando niet werken kun je het ook handmatig doen:
 Download laatste windows release van https://github.com/cargo-generate/cargo-generate/releases
 Pak cargo-generate.exe uit naar ~\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin
 
