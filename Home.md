@@ -4,8 +4,6 @@
 
 In dit repository zijn de cursushandleiding, de opdrachten en de PowerPoint presentaties opgenomen die bij de cursus RTS10 (Real-Time Systems) van de minor Embedded Systems van de Hogeschool Rotterdam gebruikt worden.
 
-**Let op! Deze wiki is nog niet volledig voor studiejaar 2023-2024.**
-
 De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeteringen en suggesties zijn altijd welkom! Maak als je ons feedback wilt geven een [issue](https://bitbucket.org/HR_ELEKTRO/rts10/issues) aan.
 
 ## Cursushandleiding
@@ -25,17 +23,17 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 ## Weekplanning
 
-| Week | PowerPoint | Pdf | Opdrachten | Opmerkingen en verwijzingen |
+| Week      | PowerPoint                                    | Pdf                                         | Opdrachten                                                              | Opmerkingen en verwijzingen                                                                                                                                                                                 |
 | --------- | --------------------------------------------- | ------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1 (Intro) | [Intro.pptx](Presentaties/RTS10_Intro.pptx) | [Intro.pdf](Presentaties/RTS10_Intro.pdf) | | |
-| 1 | [Week_1.pptx](Presentaties/RTS10_Week_1.pptx) | [Week_1.pdf](Presentaties/RTS10_Week_1.pdf) | [Opdrachten Week 1.pdf](Opdrachten/Opdrachten_Week_1.pdf) | [LEGv7 Pinky instructieset](LEGv7.md) |
-| 2 | [Week_2.pptx](Presentaties/RTS10_Week_2.pptx) | [Week_2.pdf](Presentaties/RTS10_Week_2.pdf) | [Opdrachten Week 2.pdf](Opdrachten/Opdrachten_Week_2.pdf) | [Assembly_assignment_ebook.pdf](Assembly_opdracht/Assembly_assignment_ebook.pdf) om online te bekijken. [Assembly_assignment.pdf](Assembly_opdracht/Assembly_assignment.pdf) om dubbelzijdig af te drukken. |
-| 3 | [Week_3.pptx](Presentaties/RTS10_Week_3.pptx) | [Week_3.pdf](Presentaties/RTS10_Week_3.pdf) | [Opdrachten Week 3.pdf](Opdrachten/Opdrachten_Week_3.pdf) | |
-| 4 | [Week_4.pptx](Presentaties/RTS10_Week_4.pptx) | [Week_4.pdf](Presentaties/RTS10_Week_4.pdf) | [Opdrachten Week 4.pdf](Opdrachten/Opdrachten_Week_4.pdf) | |
-| 5 | [Week_5.pptx](Presentaties/RTS10_Week_5.pptx) | [Week_5.pdf](Presentaties/RTS10_Week_5.pdf) | [Opdrachten Week 5.pdf](Opdrachten/Opdrachten_Week_5.pdf) | [Kennisclips pthreads](https://hrelektrotechniek.bitbucket.io/pthread/), [Using pthreads in STM32CubeIDE](https://bitbucket.org/HR_ELEKTRO/rts10/wiki/pthreads.md) |
-| 6 | [Week_6.pptx](Presentaties/RTS10_Week_6.pptx) | [Week_6.pdf](Presentaties/RTS10_Week_6.pdf) | [Opdrachten Week 6.pdf](Opdrachten/Opdrachten_Week_6.pdf) en zie email! | [Handouts_Week_6.pdf](Presentaties/Handouts_Week_6.pdf), [Antwoorden_opdrachten_week_6.pdf](Opdrachten/Opdrachten_Week_6_Antwoorden.pdf) |
-| 7 | [Week_7.pptx](Presentaties/RTS10_Week_7.pptx) | [Week_7.pdf](Presentaties/RTS10_Week_7.pdf) | [Opdrachten Week 7.pdf](Opdrachten/Opdrachten_Week_7.pdf) | |
-| 8 | [Week_8.pptx](Presentaties/RTS10_Week_8.pptx) | [Week_8.pdf](Presentaties/RTS10_Week_8.pdf)| [Opdrachten Week 8.pdf](Opdrachten/Opdrachten_Week_8.pdf) | |
+| 1 (Intro) | [Intro.pptx](Presentaties/RTS10_Intro.pptx)   | [Intro.pdf](Presentaties/RTS10_Intro.pdf)   |                                                                         |                                                                                                                                                                                                             |
+| 1         | [Week_1.pptx](Presentaties/RTS10_Week_1.pptx) | [Week_1.pdf](Presentaties/RTS10_Week_1.pdf) | [Opdrachten Week 1.pdf](Opdrachten/Opdrachten_Week_1.pdf)               | [LEGv7 Pinky instructieset](LEGv7.md)                                                                                                                                                                       |
+| 2         | [Week_2.pptx](Presentaties/RTS10_Week_2.pptx) | [Week_2.pdf](Presentaties/RTS10_Week_2.pdf) | [Opdrachten Week 2.pdf](Opdrachten/Opdrachten_Week_2.pdf)               | [Assembly_assignment_ebook.pdf](Assembly_opdracht/Assembly_assignment_ebook.pdf) om online te bekijken. [Assembly_assignment.pdf](Assembly_opdracht/Assembly_assignment.pdf) om dubbelzijdig af te drukken. |
+| 3         | [Week_3.pptx](Presentaties/RTS10_Week_3.pptx) | [Week_3.pdf](Presentaties/RTS10_Week_3.pdf) | [Opdrachten Week 3.pdf](Opdrachten/Opdrachten_Week_3.pdf)               |                                                                                                                                                                                                             |
+| 4         | [Week_4.pptx](Presentaties/RTS10_Week_4.pptx) | [Week_4.pdf](Presentaties/RTS10_Week_4.pdf) | [Opdrachten Week 4.pdf](Opdrachten/Opdrachten_Week_4.pdf)               |                                                                                                                                                                                                             |
+| 5         | [Week_5.pptx](Presentaties/RTS10_Week_5.pptx) | [Week_5.pdf](Presentaties/RTS10_Week_5.pdf) | [Opdrachten Week 5.pdf](Opdrachten/Opdrachten_Week_5.pdf)               | [Kennisclips pthreads](https://hrelektrotechniek.bitbucket.io/pthread/), [Using pthreads in STM32CubeIDE](https://bitbucket.org/HR_ELEKTRO/rts10/wiki/pthreads.md)                                          |
+| 6         | [Week_6.pptx](Presentaties/RTS10_Week_6.pptx) | [Week_6.pdf](Presentaties/RTS10_Week_6.pdf) | [Opdrachten Week 6.pdf](Opdrachten/Opdrachten_Week_6.pdf) en zie email! | [Handouts_Week_6.pdf](Presentaties/Handouts_Week_6.pdf), [Antwoorden_opdrachten_week_6.pdf](Opdrachten/Opdrachten_Week_6_Antwoorden.pdf)                                                                    |
+| 7         | [Week_7.pptx](Presentaties/RTS10_Week_7.pptx) | [Week_7.pdf](Presentaties/RTS10_Week_7.pdf) | [Opdrachten Week 7.pdf](Opdrachten/Opdrachten_Week_7.pdf)               |                                                                                                                                                                                                             |
+| 8         | [Week_8.pptx](Presentaties/RTS10_Week_8.pptx) | [Week_8.pdf](Presentaties/RTS10_Week_8.pdf) | [Opdrachten Week 8.pdf](Opdrachten/Opdrachten_Week_8.pdf)               |                                                                                                                                                                                                             |
 
 ## Verslagen
 
@@ -63,6 +61,9 @@ Het is van belang dat de logic analyser te gebruiken is met de [software van *Sa
 We maken bij RTS10 gebruik van:
 
 - STM32CubeIDE, de IDE van STMicroelectronics. Deze is gratis te downloaden vanaf de [STM32CubeIDE download pagina](https://www.st.com/en/development-tools/stm32cubeide.html).
+  Je moet dan wel een account aanmaken bij STMicroelectronics of je gegevens achterlaten. Als alternatief kun je het installatiebestand ook downloaden vanuit het RTS10 MS-Team.
+
+  ![](downloadSTM32CubeIDE.png).
 - De software voor de logic analyser kun je vinden in Liquit en op [https://www.saleae.com/downloads/](https://www.saleae.com/downloads/).
 
 ## Literatuur
