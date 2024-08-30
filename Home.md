@@ -63,7 +63,8 @@ We maken bij RTS10 gebruik van:
 - STM32CubeIDE, de IDE van STMicroelectronics. Deze is gratis te downloaden vanaf de [STM32CubeIDE download pagina](https://www.st.com/en/development-tools/stm32cubeide.html).
   Je moet dan wel een account aanmaken bij STMicroelectronics of je gegevens achterlaten. Als alternatief kun je het installatiebestand ook downloaden vanuit het RTS10 MS-Team.
 
-  ![](downloadSTM32CubeIDE.png).
+  ![](downloadSTM32CubeIDE.png)
+
 - De software voor de logic analyser kun je vinden in Liquit en op [https://www.saleae.com/downloads/](https://www.saleae.com/downloads/).
 
 ## Literatuur
