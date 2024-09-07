@@ -82,4 +82,4 @@ We maken bij RTS10 gebruik van:
 - [Using bit-banding in Cortex-M4 microcontrollers; CMSIS style](Blinky_CMSIS_BB.md).
 - [Using pthreads in STM32CubeIDE](pthreads.md).
 - ...
-Nogmaals testen.
+
