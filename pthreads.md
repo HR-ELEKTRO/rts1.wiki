@@ -10,7 +10,7 @@ There is a standard [POSIX API](https://www.freertos.org/FreeRTOS-Plus/FreeRTOS_
 The source code for the POSIX API is available on [GitHub](https://github.com/FreeRTOS/Lab-Project-FreeRTOS-POSIX) and can be included in a STM32CubeIDE project.
 
 ## Example projects for pthreads in STM32CubeIDE
-A number of example projects are provided in the zip-file [pthreads.zip](https://bitbucket.org/HR_ELEKTRO/rts10/raw/master/Opdrachten/buffer.zip) these projects are mend for the STM32F411E-DISCO development board, but can easily be ported to other STM32 boards.
+A number of example projects are provided in the zip-file [pthreads.zip](https://bitbucket.org/HR_ELEKTRO/rts10/raw/master/Opdrachten/pthreads.zip) these projects are mend for the STM32F411E-DISCO development board, but can easily be ported to other STM32 boards.
 
 Import this project into STM32CubeIDE with the menu-option File>Import..., General>Projects from Folder or Archive, Next, Archive, select the file pthread.zip, Open and Finish.
 
