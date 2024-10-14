@@ -34,7 +34,9 @@ Installeer ook de Visual Studio Code extensies:
 
 ```powershell
 PS > winget install --id Rustlang.Rustup
+PS > rustup install stable
 ```
+Wellicht moet je voor het laatste commando eerst een nieuw powershellvenster openen. 
 
 # Embedded software installeren (Week 8)
 
