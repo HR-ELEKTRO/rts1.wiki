@@ -1,8 +1,15 @@
 <!-- LTeX: language=nl -->
 
-# Rust en IDE installeren op windows (Week 7)
+# Rust en IDE installeren 
+Je hebt de volgende zaken nodig:
+- git
+- VS Code
+- rustup
+- en voor windows nog MS visual studio build tools
 
-Alles wordt uitgevoerd in de PowerShell
+Op Linux/MacOS kun je de package manager van je distributie gebruiken, of bijvoorbeeld brew voor MacOS.
+
+Op windows wordt alles uitgevoerd in de PowerShell met winget.
 
 ## git
 Mocht je nog geen git hebben geïnstalleerd dan kun je dit doen met het commando
@@ -10,7 +17,7 @@ Mocht je nog geen git hebben geïnstalleerd dan kun je dit doen met het commando
 PS > winget install git
 ```
 
-## ms build tools
+## ms build tools (alleen windows)
 ```powershell
 PS > winget install --id Microsoft.VisualStudio.2022.BuildTools
 ```
@@ -39,6 +46,14 @@ PS > rustup install stable
 Wellicht moet je voor het laatste commando eerst een nieuw powershellvenster openen. 
 
 # Embedded software installeren (Week 8)
+
+Je hebt de volgende zaken nodig:
+- arm-none-eabi-gdb
+- openocd
+- rustup
+
+Gebruik weer je eigen package manager om deze zaken te installeren.
+Voor windows:
 
 ## ARM Cross Compiler en GDB
 
@@ -73,3 +88,30 @@ PS > rustup target add thumbv7em-none-eabihf
 PS > code ./<jouw_project_naam>
 ```
 In VS Code kun je direct op F5 drukken om het project te compileren en te debuggen.
+
+# Problemen?
+
+Als debuggen niet werkt:
+- Herstart dan eerst even VS Code om de aangepast paden te laden. Als dat niet helpt. check in een terminal of de commando's *openocd* en *arm-none-eabi-gdb* worden herkend. Als deze in de terminal niet worden herkend dat staat je Path variabele niet goed ingesteld.
+
+    In windows kun je een CMD venster openen (of in powershell cmd uitvoeren), en 
+    ```CMD
+    > echo %PATH% 
+    ```
+    intypen om de paden te zien in de terminal.
+
+    In Linux/MacOS kun je in de terminal 
+    ```bash
+    $ echo $PATH
+    ```
+    uitvoeren om PATH te bekijken.
+
+    Mochten de paden naar openocd en arm-none-eabi-gdb wel goed zijn, dan staan wellicht niet de juiste bestanden in die mappen, dus kijk in het betreffende pad of je de executable kunt vinden.
+
+Als builden niet werkt:
+- Hoogst warschijnlijk 
+    ``` PS
+    PS > rustup target add thumbv7em-none-eabihf
+    ```
+    vergeten. Zo niet, controleer even of $HOME/.cargo/bin in jouw PATH staat.
+- Wellicht mis je nog wat compilers e.d., onder Windows staan die in de msvc buildtools, onder Linux/MacOS wellicht een base-devel package o.i.d. installeren.  
