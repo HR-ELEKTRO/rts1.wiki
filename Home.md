@@ -16,9 +16,7 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van links naar specifieke locaties in andere pdf-bestanden. Om dit te laten werken is het nodig om je browserinstellingen aan te passen.
 
 - Microsoft Edge: Installeer deze extensie: [https://microsoftedge.microsoft.com/addons/detail/pdf-reader/nhppiemcomgngbgdeffdgkhnkjlgpcdi](https://microsoftedge.microsoft.com/addons/detail/pdf-reader/nhppiemcomgngbgdeffdgkhnkjlgpcdi).
-
 - Google Chrome: Installeer deze extensie: [https://chrome.google.com/webstore/detail/pdf-reader/ieepebpjnkhaiioojkepfniodjmjjihl](https://chrome.google.com/webstore/detail/pdf-reader/ieepebpjnkhaiioojkepfniodjmjjihl).
-
 - Firefox: Type `about:config` in de adresbalk, zoek naar `browser.download.open_pdf_attachments_inline` en zet deze optie op `true`.
 
 ## Weekplanning
@@ -31,7 +29,7 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 | 3         | [Week_3.pptx](Presentaties/RTS10_Week_3.pptx) | [Week_3.pdf](Presentaties/RTS10_Week_3.pdf) | [Opdrachten Week 3.pdf](Opdrachten/Opdrachten_Week_3.pdf)               |                                                                                                                                                                                                             |
 | 4         | [Week_4.pptx](Presentaties/RTS10_Week_4.pptx) | [Week_4.pdf](Presentaties/RTS10_Week_4.pdf) | [Opdrachten Week 4.pdf](Opdrachten/Opdrachten_Week_4.pdf)               |                                                                                                                                                                                                             |
 | 5         | [Week_5.pptx](Presentaties/RTS10_Week_5.pptx) | [Week_5.pdf](Presentaties/RTS10_Week_5.pdf) | [Opdrachten Week 5.pdf](Opdrachten/Opdrachten_Week_5.pdf)               | [Kennisclips pthreads](https://hrelektrotechniek.bitbucket.io/pthread/), [Using pthreads in STM32CubeIDE](pthreads)                                          |
-| 6         | [Week_6.pptx](Presentaties/RTS10_Week_6.pptx) | [Week_6.pdf](Presentaties/RTS10_Week_6.pdf) | [Opdrachten Week 6.pdf](Opdrachten/Opdrachten_Week_6.pdf) en zie email! | [Handouts_Week_6.pdf](Presentaties/Handouts_Week_6.pdf), [Antwoorden_opdrachten_week_6.pdf](Opdrachten/Opdrachten_Week_6_Antwoorden.pdf)                                                                    |
+| 6         | [Week_6.pptx](Presentaties/RTS10_Week_6.pptx) | [Week_6.pdf](Presentaties/RTS10_Week_6.pdf) | [Opdrachten Week 6.pdf](Opdrachten/Opdrachten_Week_6.pdf) en zie email! | [Handouts_Week_6.pdf](Presentaties/Handouts_Week_6.pdf)<!--, [Antwoorden_opdrachten_week_6.pdf](Opdrachten/Opdrachten_Week_6_Antwoorden.pdf)-->                                                                    |
 | 7         | [Week_7.pptx](Presentaties/RTS10_Week_7.pptx) | [Week_7.pdf](Presentaties/RTS10_Week_7.pdf) | [Opdrachten Week 7.pdf](Opdrachten/Opdrachten_Week_7.pdf)               |                                                                                                                                                                                                             |
 | 8         | [Week_8.pptx](Presentaties/RTS10_Week_8.pptx) | [Week_8.pdf](Presentaties/RTS10_Week_8.pdf) | [Opdrachten Week 8.pdf](Opdrachten/Opdrachten_Week_8.pdf)               |                                                                                                                                                                                                             |
 
