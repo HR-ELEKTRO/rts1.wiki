@@ -79,5 +79,6 @@ We maken bij RTS10 gebruik van:
 - [POSIX API: The Open Group Base Specifications Issue 7, 2018 edition IEEE Std 1003.1™-2017 (Revision of IEEE Std 1003.1-2008)](https://pubs.opengroup.org/onlinepubs/9699919799/).
 - [Using bit-banding in Cortex-M4 microcontrollers; CMSIS style](Blinky_CMSIS_BB).
 - [Using pthreads in STM32CubeIDE](pthreads).
+- [Safer, faster and more reliable software: the industrial impact of Rust](https://bits-chips.com/magazine/bc202506/?ct=t%28BC_MAGAZINE_2025_5_COPY_02%29&pagenr=30) Artikel in Bits&Chips over het gebruik van Rust in embedded systemen (19 september 2025).
 - ...
 
