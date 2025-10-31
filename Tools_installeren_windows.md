@@ -62,6 +62,7 @@ PS > winget install --id Arm.GnuArmEmbeddedToolchain
 ```
 
 ## cargo generate
+Open "Developer Command Prompt for VS 2022" en voer het volgende commando uit:
 
 ```powershell
 PS > cargo install cargo-generate
@@ -74,7 +75,7 @@ Pak cargo-generate.exe uit naar ~\.rustup\toolchains\stable-x86_64-pc-windows-ms
 
 ## openocd
 
-Download laatste windows versie van https://github.com/xpack-dev-tools/openocd-xpack/releases/
+Download laatste windows versie ( xpack-openocd-<versie>-win32-x64.zip ) van https://github.com/xpack-dev-tools/openocd-xpack/releases/
 Pak ergens uit, voeg bin map toe aan pad. (tijdelijk met `PS> env:PATH += ';C:/mijn/pad/bin' `)
 
 # Project importeren en debuggen
@@ -82,8 +83,7 @@ Pak ergens uit, voeg bin map toe aan pad. (tijdelijk met `PS> env:PATH += ';C:/m
 ```powershell
 PS > cargo generate --git https://bitbucket.org/HR_ELEKTRO/rts10_projects.git rust_quick_start
 Project Name : <jouw_project_naam>
-PS > rustup toolchain install nightly
-PS > rustup default nightly
+PS > rustup install stable
 PS > rustup target add thumbv7em-none-eabihf
 PS > code ./<jouw_project_naam>
 ```
