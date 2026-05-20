@@ -10,7 +10,7 @@ There is a standard [POSIX API](https://www.freertos.org/FreeRTOS-Plus/FreeRTOS_
 The source code for the POSIX API is available on [GitHub](https://github.com/FreeRTOS/Lab-Project-FreeRTOS-POSIX) and can be included in a STM32CubeIDE project.
 
 ## Example projects for pthreads in STM32CubeIDE
-A number of example projects are provided in the zip-file [pthreads.zip](https://bitbucket.org/HR_ELEKTRO/rts10/raw/master/Opdrachten/pthreads.zip) these projects are mend for the STM32F411E-DISCO development board, but can easily be ported to other STM32 boards.
+A number of example projects are provided in the zip-file [pthreads.zip](https://raw.githubusercontent.com/HR-ELEKTRO/rts1/refs/heads/master/Opdrachten/pthreads.zip) these projects are mend for the STM32F411E-DISCO development board, but can easily be ported to other STM32 boards.
 
 Import this project into STM32CubeIDE with the menu-option File>Import..., General>Projects from Folder or Archive, Next, Archive, select the file pthread.zip, Open and Finish.
 
@@ -18,19 +18,19 @@ Import this project into STM32CubeIDE with the menu-option File>Import..., Gener
 
 This zip file contains the following projects:
 
-- **pthread**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/pthread.c) shows how two threads can run concurrent.
-- **pthread_join**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/pthread_join.c) shows how to wait for a thread to finish.
-- **pthread_par**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/pthread_par.c) shows how to pass parameters to a thread.
-- **pthread_shared**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/pthread_shared.c) shows a synchronization problem which occurs when two alternating threads share a variable.
-- **mutex**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mutex.c) shows how two threads can run concurrent and share a resource without a synchronization problem, by using a mutex.
-- **mutex_priority_inheritance**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mutex_priority_inheritance.c) shows that FreeRTOS uses priority inheritance.
-- **pthread_philosophers**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/pthread_philosophers.c) shows a classic deadlock problem, the [dining philosophers](https://en.wikipedia.org/wiki/Dining_philosophers_problem), that can arise if threads lock two mutexes in the same order.
-- **pthread_philosophers_solution**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/pthread_philosophers_solution.c) shows how to solve the dining philosophers problem by locking the mutexes in a different order.
-- **pthread_philosophers_semaphore**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/pthread_philosophers_emaphore.c) shows how to solve the dining philosophers problem by allowing no more than four philosophers to eat at the same time. This is done by using a semaphore.
-- **mqueue**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mqueue.c) shows how to use a message queue to communicate between threads.
-- **mqueue_array**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mqueue_array.c) shows how to use a message queue to transfer an array of integers from one thread to another.
-- **mqueue_struct**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mqueue_struct.c) shows how to use a message queue to transfer a structure from one thread to another.
-- **mqueue_prio**: This [program](https://bitbucket.org/HR_ELEKTRO/rts10/src/master/progs/mqueue_prio.c) shows that the implementation of mqueue in FreeRTOS doesn't support priority. The msg_prio argument is iggnored, see [https://docs.aws.amazon.com/freertos/latest/lib-ref/html2/posix/mqueue_8h.html#a753177f77f6eec2a80b57e8a68b36bed](https://aws.github.io/amazon-freertos/202107.00/html2/posix/mqueue_8h.html#a753177f77f6eec2a80b57e8a68b36bed).
+- **pthread**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/pthread.c) shows how two threads can run concurrent.
+- **pthread_join**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/pthread_join.c) shows how to wait for a thread to finish.
+- **pthread_par**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/pthread_par.c) shows how to pass parameters to a thread.
+- **pthread_shared**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/pthread_shared.c) shows a synchronization problem which occurs when two alternating threads share a variable.
+- **mutex**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/mutex.c) shows how two threads can run concurrent and share a resource without a synchronization problem, by using a mutex.
+- **mutex_priority_inheritance**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/mutex_priority_inheritance.c) shows that FreeRTOS uses priority inheritance.
+- **pthread_philosophers**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/pthread_philosophers.c) shows a classic deadlock problem, the [dining philosophers](https://en.wikipedia.org/wiki/Dining_philosophers_problem), that can arise if threads lock two mutexes in the same order.
+- **pthread_philosophers_solution**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/pthread_philosophers_solution.c) shows how to solve the dining philosophers problem by locking the mutexes in a different order.
+- **pthread_philosophers_semaphore**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/pthread_philosophers_emaphore.c) shows how to solve the dining philosophers problem by allowing no more than four philosophers to eat at the same time. This is done by using a semaphore.
+- **mqueue**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/mqueue.c) shows how to use a message queue to communicate between threads.
+- **mqueue_array**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/mqueue_array.c) shows how to use a message queue to transfer an array of integers from one thread to another.
+- **mqueue_struct**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/mqueue_struct.c) shows how to use a message queue to transfer a structure from one thread to another.
+- **mqueue_prio**: This [program](https://github.com/HR-ELEKTRO/rts1/tree/master/progs/mqueue_prio.c) shows that the implementation of mqueue in FreeRTOS doesn't support priority. The msg_prio argument is iggnored, see [https://docs.aws.amazon.com/freertos/latest/lib-ref/html2/posix/mqueue_8h.html#a753177f77f6eec2a80b57e8a68b36bed](https://aws.github.io/amazon-freertos/202107.00/html2/posix/mqueue_8h.html#a753177f77f6eec2a80b57e8a68b36bed).
 
 ## Copying and modifying the example projects
 
