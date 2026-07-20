@@ -8,8 +8,8 @@ De informatie in dit repository is zoals alle mensenwerk niet foutloos, verbeter
 
 ## Cursushandleiding
 
-- [Cursushandleiding_RTS1_ebook.pdf](Cursushandleiding/Cursushandleiding_RTS1_ebook.pdf) om online te bekijken.
-- [Cursushandleiding_RTS1.pdf](Cursushandleiding/Cursushandleiding_RTS1.pdf) om dubbelzijdig af te drukken.
+- [Cursushandleiding_RTS10_ebook.pdf](Cursushandleiding/Cursushandleiding_RTS10_ebook.pdf) om online te bekijken.
+- [Cursushandleiding_RTS10.pdf](Cursushandleiding/Cursushandleiding_RTS10.pdf) om dubbelzijdig af te drukken.
 
 ## Voor je begint: pas je browserinstellingen aan!
 
