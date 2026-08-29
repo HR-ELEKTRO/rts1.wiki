@@ -48,7 +48,7 @@ Om de tijdsduur van digitale signalen nauwkeurig te meten raden wij je aan zelf 
 Het is van belang dat de logic analyser te gebruiken is met de [software van *Saleae*](https://www.saleae.com/downloads/). Enkele opties zijn:
 
 - [Logic Analyzer 8 kanaals USB - TinyTronics](https://www.tinytronics.nl/shop/nl/gereedschap-en-montage/meten/oscilloscopen-en-logic-analyzers/logic-analyzer-8-kanaals-usb);
-- [Usb Logic Scm 24Mhz 8 Kanaals 24M/Seconden Logic Analyzer - AliExpress](https://nl.aliexpress.com/item/1005005357814678.html).
+- [USB Logic Analyzer 24MHz 8 Channel 24M/seconds Logic Analyzer - AliExpress](https://nl.aliexpress.com/item/1005009034125319.html).
 
 ## Benodigde software
 
