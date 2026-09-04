@@ -56,8 +56,10 @@ We maken bij RTS1 gebruik van:
 
 - STM32CubeIDE, de IDE van STMicroelectronics. Deze is gratis te downloaden vanaf de [STM32CubeIDE download pagina](https://www.st.com/en/development-tools/stm32cubeide.html).
   Je moet dan wel een account aanmaken bij STMicroelectronics of je gegevens achterlaten. Als alternatief kun je het installatiebestand ook downloaden vanuit het RTS1 MS-Team.
+- STM32CubeMX, de configuratietool van STMicroelectronics. Deze is gratis te downloaden vanaf de [STM32CubeMX download pagina](https://www.st.com/en/development-tools/stm32cubemx.html).
+  Je moet dan wel een account aanmaken bij STMicroelectronics of je gegevens achterlaten. Als alternatief kun je het installatiebestand ook downloaden vanuit het RTS1 MS-Team.
 
-  ![](downloadSTM32CubeIDE.png)
+  ![](downloadSTM_software.png)
 
 - De software voor de logic analyser kun je vinden in Liquit en op [https://www.saleae.com/downloads/](https://www.saleae.com/downloads/).
 
