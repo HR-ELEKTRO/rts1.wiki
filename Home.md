@@ -31,7 +31,7 @@ In de pdf-bestanden die je op deze wiki vindt, wordt veel gebruik gemaakt van li
 
 ## Verslagen
 
-RTS1 wordt getoetst op basis van verschillende praktische opdrachten. De resultaten van deze opdrachten worden vastgelegd in 3 verslagen die afzonderlijk worden beoordeeld. Meer informatie vind je in de [cursushandleiding](Cursushandleiding/Cursushandleiding_RTS1_ebook.pdf#section.5).
+RTS1 wordt getoetst op basis van verschillende praktische opdrachten. De resultaten van deze opdrachten worden vastgelegd in 3 verslagen die afzonderlijk worden beoordeeld. Meer informatie vind je in de [cursushandleiding](Cursushandleiding/Cursushandleiding_RTS10_ebook.pdf#section.5).
 De nakijkmodellen voor de verschillende verslagen vind je hier:
 
 - [Nakijkmodel verslag 1](Nakijkmodellen/Nakijkmodel_verslag_1.pdf)
