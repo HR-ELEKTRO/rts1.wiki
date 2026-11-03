@@ -83,7 +83,14 @@ Pak cargo-generate.exe uit naar ~\.rustup\toolchains\stable-x86_64-pc-windows-ms
 
 ### openocd
 
-Download laatste windows versie ( xpack-openocd-<versie>-win32-x64.zip ) van https://github.com/xpack-dev-tools/openocd-xpack/releases/
+Installeer openocd via winget:
+
+```powershell
+winget install -e --id xpack-dev-tools.openocd-xpack
+```
+
+OF
+Download zelf laatste windows versie ( xpack-openocd-<versie>-win32-x64.zip ) van https://github.com/xpack-dev-tools/openocd-xpack/releases/
 Pak ergens uit, voeg bin map toe aan pad. (tijdelijk met `PS> $env:PATH += ';C:/mijn/pad/bin' `)
 
 # Project importeren en debuggen
